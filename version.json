@@ -1,0 +1,18 @@
+{
+  "products": [
+    {
+      "id": "kotonoha",
+      "version": "1.0.0",
+      "url": "https://tenro-vrc.booth.pm/items/9337177",
+      "note": "",
+      "reactionCompat": 1
+    },
+    {
+      "id": "kotonashi",
+      "version": "1.0.0",
+      "url": "https://tenro-vrc.booth.pm/items/9337177",
+      "note": "",
+      "reactionCompat": 0
+    }
+  ]
+}
