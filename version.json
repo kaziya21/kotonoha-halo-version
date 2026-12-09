@@ -2,16 +2,16 @@
   "products": [
     {
       "id": "kotonoha",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "url": "https://tenro-vrc.booth.pm/items/9337177",
-      "note": "（テスト）表示の確認です。強めのお知らせの例。",
-      "reactionCompat": 2
+      "note": "",
+      "reactionCompat": 1
     },
     {
       "id": "kotonashi",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "url": "https://tenro-vrc.booth.pm/items/9337177",
-      "note": "（テスト）表示の確認です。ふつうのお知らせの例。",
+      "note": "",
       "reactionCompat": 0
     }
   ]
